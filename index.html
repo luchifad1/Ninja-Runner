@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Ninja Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شاشة البداية -->
+<div id="startScreen" class="screen">
+  <h1>Ninja Runner</h1>
+  <input id="playerName" placeholder="اكتب اسمك">
+  <button id="startBtn">ابدأ اللعب</button>
+  <p>قفز: مسافة | انحناء: ↓</p>
+</div>
+
+<!-- اللعبة -->
+<div id="gameContainer" class="hidden">
+  <div id="hud">
+    <span id="nameDisplay"></span>
+    <span>النقاط: <span id="score">0</span></span>
+  </div>
+
+  <div id="game">
+    <div id="player"></div>
+  </div>
+
+  <div class="controls">
+    <button id="jumpBtn">قفز</button>
+    <button id="crouchBtn">انحناء</button>
+  </div>
+</div>
+
+<!-- شاشة النهاية -->
+<div id="endScreen" class="screen hidden">
+  <h2>انتهت اللعبة</h2>
+  <p>نقاطك: <span id="finalScore"></span></p>
+  <h3>أفضل اللاعبين</h3>
+  <ul id="leaderboard"></ul>
+  <button onclick="location.reload()">إعادة اللعب</button>
+</div>
+
+<!-- الحقوق -->
+<div class="credits">@luchifad</div>
+
+<script src="script.js"></script>
+</body>
+</html>
